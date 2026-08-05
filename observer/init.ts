@@ -17,7 +17,7 @@ export function init() {
     webSubscriber,
     stockSubscriber,
     logSubscriber,
-  ];
+  ] as const;
   subscribers.forEach((subscriber) => {
     publisher.addSubscriber(subscriber);
   });

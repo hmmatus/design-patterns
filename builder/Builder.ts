@@ -14,7 +14,11 @@ export interface SearchBuilder {
 }
 
 export class ProductSearchBuilder implements SearchBuilder {
-  private producto: Producto;
+  private producto!: Producto;
+
+  constructor() {
+    this.reset();
+  }
 
   reset(): void {
     this.producto = new Producto("", "", 0, 0, false, "precio", "asc", 1, 20);
